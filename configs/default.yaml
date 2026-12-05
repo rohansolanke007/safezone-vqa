@@ -1,0 +1,30 @@
+# SafeZone-VQA configuration. Edit this file, not the code.
+seed: 42                    # base seed: same seed -> identical scenes and images
+scenes_per_tier: 20         # 20 x 3 tiers = 60 scenes -> roughly 250 tasks
+tiers: [easy, medium, hard]
+
+run_blind_baseline: true    # also ask every question WITHOUT the image
+delay_seconds: 0.0          # default pause between API calls (overridable per model)
+max_retries: 5
+backoff_base_seconds: 2.0
+
+# Models to evaluate. Only enabled ones run. "mock" needs no key or network.
+# VERIFY every `model` value below in your own provider dashboard before enabling.
+models:
+  - name: mock
+    kind: mock
+    model: mock-v1
+    delay_seconds: 0.0
+    enabled: true
+  - name: gemini
+    kind: gemini
+    model: gemini-3.5-flash-lite   # verified active in Google AI Studio for this key
+    env_key: GOOGLE_API_KEY
+    delay_seconds: 4.5            # safe pacing for free-tier RPM limits
+    enabled: true
+  - name: openrouter
+    kind: openrouter
+    model: REPLACE_WITH_A_VISION_MODEL_ID   # <-- VERIFY & set a vision model ID from openrouter.ai/models
+    env_key: OPENROUTER_API_KEY
+    delay_seconds: 2.0
+    enabled: false

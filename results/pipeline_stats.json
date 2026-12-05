@@ -1,0 +1,22 @@
+{
+  "scenes": 60,
+  "tasks_generated": 242,
+  "skipped_questions": {
+    "nearest_worker_to_forklift: nearest two workers too close in distance": 17,
+    "zone_with_most_workers: only one zone": 31,
+    "zone_with_most_workers: tie": 10
+  },
+  "tasks_verified": 242,
+  "tasks_rejected": 0,
+  "verifier_selftest": {
+    "corrupted": 13,
+    "caught": 13
+  },
+  "tasks_by_type": {
+    "count_in_zone": 60,
+    "count_no_helmet": 60,
+    "violation_yes_no": 60,
+    "nearest_worker_to_forklift": 43,
+    "zone_with_most_workers": 19
+  }
+}

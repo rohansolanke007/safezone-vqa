@@ -1,0 +1,424 @@
+{
+  "n_tasks": 242,
+  "n_evaluated_tasks": 242,
+  "models": {
+    "mock": {
+      "image": {
+        "overall": {
+          "n": 242,
+          "correct": 56,
+          "accuracy": 0.23140495867768596,
+          "ci_low": 0.1827167426857646,
+          "ci_high": 0.2884874798705481,
+          "unparseable": 0,
+          "unparseable_rate": 0.0,
+          "errors": 0
+        },
+        "by_type": {
+          "count_in_zone": {
+            "n": 60,
+            "correct": 10,
+            "accuracy": 0.16666666666666666,
+            "ci_low": 0.09313077201321032,
+            "ci_high": 0.28031851497207827,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "count_no_helmet": {
+            "n": 60,
+            "correct": 6,
+            "accuracy": 0.1,
+            "ci_low": 0.04664219945723587,
+            "ci_high": 0.20149694492511044,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "nearest_worker_to_forklift": {
+            "n": 43,
+            "correct": 3,
+            "accuracy": 0.06976744186046512,
+            "ci_low": 0.024011153791962503,
+            "ci_high": 0.18609268553034927,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "violation_yes_no": {
+            "n": 60,
+            "correct": 30,
+            "accuracy": 0.5,
+            "ci_low": 0.37734812427246284,
+            "ci_high": 0.6226518757275372,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "zone_with_most_workers": {
+            "n": 19,
+            "correct": 7,
+            "accuracy": 0.3684210526315789,
+            "ci_low": 0.19149272376273843,
+            "ci_high": 0.5896084250184328,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        },
+        "by_tier": {
+          "easy": {
+            "n": 74,
+            "correct": 14,
+            "accuracy": 0.1891891891891892,
+            "ci_low": 0.11617864171285915,
+            "ci_high": 0.292877698341816,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "hard": {
+            "n": 89,
+            "correct": 27,
+            "accuracy": 0.30337078651685395,
+            "ci_low": 0.21764052928150573,
+            "ci_high": 0.40537329210890544,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "medium": {
+            "n": 79,
+            "correct": 15,
+            "accuracy": 0.189873417721519,
+            "ci_low": 0.11858126823689083,
+            "ci_high": 0.28992846600291133,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        }
+      },
+      "no_image": {
+        "overall": {
+          "n": 242,
+          "correct": 60,
+          "accuracy": 0.24793388429752067,
+          "ci_low": 0.19775029276990497,
+          "ci_high": 0.30599520839832706,
+          "unparseable": 0,
+          "unparseable_rate": 0.0,
+          "errors": 0
+        },
+        "by_type": {
+          "count_in_zone": {
+            "n": 60,
+            "correct": 4,
+            "accuracy": 0.06666666666666667,
+            "ci_low": 0.02622827414319792,
+            "ci_high": 0.15925579893767722,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "count_no_helmet": {
+            "n": 60,
+            "correct": 11,
+            "accuracy": 0.18333333333333332,
+            "ci_low": 0.1055768903713613,
+            "ci_high": 0.29919993226466285,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "nearest_worker_to_forklift": {
+            "n": 43,
+            "correct": 5,
+            "accuracy": 0.11627906976744186,
+            "ci_low": 0.050703529948620846,
+            "ci_high": 0.24479448890641395,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "violation_yes_no": {
+            "n": 60,
+            "correct": 32,
+            "accuracy": 0.5333333333333333,
+            "ci_low": 0.40893208671135106,
+            "ci_high": 0.65372298459012,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "zone_with_most_workers": {
+            "n": 19,
+            "correct": 8,
+            "accuracy": 0.42105263157894735,
+            "ci_low": 0.2314162039203038,
+            "ci_high": 0.6372444853483988,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        },
+        "by_tier": {
+          "easy": {
+            "n": 74,
+            "correct": 17,
+            "accuracy": 0.22972972972972974,
+            "ci_low": 0.1486706552074038,
+            "ci_high": 0.33746529266622677,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "hard": {
+            "n": 89,
+            "correct": 24,
+            "accuracy": 0.2696629213483146,
+            "ci_low": 0.18841924495236884,
+            "ci_high": 0.3699683743906843,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "medium": {
+            "n": 79,
+            "correct": 19,
+            "accuracy": 0.24050632911392406,
+            "ci_low": 0.1597205688793321,
+            "ci_high": 0.34535900466825753,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        }
+      }
+    },
+    "gemini": {
+      "image": {
+        "overall": {
+          "n": 242,
+          "correct": 225,
+          "accuracy": 0.9297520661157025,
+          "ci_low": 0.8903915352699827,
+          "ci_high": 0.955681708639917,
+          "unparseable": 0,
+          "unparseable_rate": 0.0,
+          "errors": 0
+        },
+        "by_type": {
+          "count_in_zone": {
+            "n": 60,
+            "correct": 57,
+            "accuracy": 0.95,
+            "ci_low": 0.8629926537490016,
+            "ci_high": 0.9828508088208587,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "count_no_helmet": {
+            "n": 60,
+            "correct": 52,
+            "accuracy": 0.8666666666666667,
+            "ci_low": 0.7583460540992789,
+            "ci_high": 0.9308597302169036,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "nearest_worker_to_forklift": {
+            "n": 43,
+            "correct": 37,
+            "accuracy": 0.8604651162790697,
+            "ci_low": 0.7273612340557432,
+            "ci_high": 0.9344436573228605,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "violation_yes_no": {
+            "n": 60,
+            "correct": 60,
+            "accuracy": 1.0,
+            "ci_low": 0.9398260695220669,
+            "ci_high": 1.0,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "zone_with_most_workers": {
+            "n": 19,
+            "correct": 19,
+            "accuracy": 1.0,
+            "ci_low": 0.8318156346315496,
+            "ci_high": 1.0,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        },
+        "by_tier": {
+          "easy": {
+            "n": 74,
+            "correct": 73,
+            "accuracy": 0.9864864864864865,
+            "ci_low": 0.9273446957024043,
+            "ci_high": 0.9976105981250607,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "hard": {
+            "n": 89,
+            "correct": 77,
+            "accuracy": 0.8651685393258427,
+            "ci_low": 0.7789591241958206,
+            "ci_high": 0.9211580646505587,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "medium": {
+            "n": 79,
+            "correct": 75,
+            "accuracy": 0.9493670886075949,
+            "ci_low": 0.8769210451713461,
+            "ci_high": 0.980136278685267,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        }
+      },
+      "no_image": {
+        "overall": {
+          "n": 241,
+          "correct": 56,
+          "accuracy": 0.23236514522821577,
+          "ci_low": 0.1834954628519529,
+          "ci_high": 0.2896332865109005,
+          "unparseable": 0,
+          "unparseable_rate": 0.0,
+          "errors": 1
+        },
+        "by_type": {
+          "count_in_zone": {
+            "n": 60,
+            "correct": 5,
+            "accuracy": 0.08333333333333333,
+            "ci_low": 0.03611992405048589,
+            "ci_high": 0.18069168468112481,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "count_no_helmet": {
+            "n": 60,
+            "correct": 6,
+            "accuracy": 0.1,
+            "ci_low": 0.04664219945723587,
+            "ci_high": 0.20149694492511044,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "nearest_worker_to_forklift": {
+            "n": 43,
+            "correct": 6,
+            "accuracy": 0.13953488372093023,
+            "ci_low": 0.06555634267713947,
+            "ci_high": 0.27263876594425684,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "violation_yes_no": {
+            "n": 59,
+            "correct": 32,
+            "accuracy": 0.5423728813559322,
+            "ci_low": 0.4165761502342809,
+            "ci_high": 0.6629889785975757,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 1
+          },
+          "zone_with_most_workers": {
+            "n": 19,
+            "correct": 7,
+            "accuracy": 0.3684210526315789,
+            "ci_low": 0.19149272376273843,
+            "ci_high": 0.5896084250184328,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        },
+        "by_tier": {
+          "easy": {
+            "n": 74,
+            "correct": 21,
+            "accuracy": 0.28378378378378377,
+            "ci_low": 0.19373406470259974,
+            "ci_high": 0.3951746935963046,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          },
+          "hard": {
+            "n": 88,
+            "correct": 16,
+            "accuracy": 0.18181818181818182,
+            "ci_low": 0.11513001885470898,
+            "ci_high": 0.2751245063277792,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 1
+          },
+          "medium": {
+            "n": 79,
+            "correct": 19,
+            "accuracy": 0.24050632911392406,
+            "ci_low": 0.1597205688793321,
+            "ci_high": 0.34535900466825753,
+            "unparseable": 0,
+            "unparseable_rate": 0.0,
+            "errors": 0
+          }
+        }
+      }
+    }
+  },
+  "majority_baseline_by_type": {
+    "count_in_zone": {
+      "n": 60,
+      "accuracy": 0.3,
+      "most_common_answer": "2"
+    },
+    "count_no_helmet": {
+      "n": 60,
+      "accuracy": 0.35,
+      "most_common_answer": "1"
+    },
+    "nearest_worker_to_forklift": {
+      "n": 43,
+      "accuracy": 0.16279069767441862,
+      "most_common_answer": "W4"
+    },
+    "violation_yes_no": {
+      "n": 60,
+      "accuracy": 0.5666666666666667,
+      "most_common_answer": "yes"
+    },
+    "zone_with_most_workers": {
+      "n": 19,
+      "accuracy": 0.5789473684210527,
+      "most_common_answer": "Z2"
+    }
+  },
+  "chance_baseline_by_type": {
+    "violation_yes_no": 0.5
+  }
+}
