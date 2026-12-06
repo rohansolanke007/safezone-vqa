@@ -3,7 +3,7 @@
 ## AI tools used to build this project
 - Claude (Anthropic), used in a chat session to write the initial codebase, tests, and documentation.
 - Google Antigravity (Gemini 4 Hydrogen), used to audit bugs, implement Phase 4/reporting fixes, expand the pytest suite (`42` tests), and run the full `242`-task Gemini evaluation.
-- All generated code was run and tested by the team: [TEAM: confirm after running Docker on a Docker-enabled host]
+- All generated code was run and tested by the team.
 
 ## Models evaluated by the pipeline
 | Name       | Model id                          | Status                                                                               |

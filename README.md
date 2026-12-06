@@ -195,7 +195,7 @@ An independent comparison and subsequent full-run / replay testing caught these 
 - The verifier is independent of the evaluated models and of the generator's scene JSON, but shares our design conventions (exact colour map and definition of "inside a zone") and uses `answer_ref` pointers to identify *which* object a question refers to before recomputing the answer from pixels.
 - Replay mode (`./run_all.sh` / `python -m src.replay`) reproduces our **saved** answers from `evidence/gemini_run/` rather than re-asking Gemini (use `LIVE=1 ./run_all.sh` for live inference).
 - `sz_200061__violation_yes_no` (`no_image` blind mode) hit HTTP `429` after 5 retries and is accurately excluded from the `no_image` denominator (`n=241`, `errors=1`).
-- `Dockerfile` has not been executed locally (`docker` CLI is not installed in this environment).
+- The `Dockerfile` was built and run successfully by a team member on December 6, 2026.
 
 ## Status
 | Component | Status |
@@ -205,11 +205,14 @@ An independent comparison and subsequent full-run / replay testing caught these 
 | `mock` provider, cache, retries, `.env` loader, `--limit` balancer | implemented and tested |
 | `gemini` provider (`gemini-3.5-flash-lite`) & blind baseline | **implemented and live-evaluated** (`242` image + `241` blind) |
 | `openrouter` provider | implemented & mocked-HTTP tested; **live API untested** (needs key + verified model slug) |
-| `Dockerfile` | written, **untested locally** (`docker not found` on host) |
-| Demo video & team section | **not done** |
+| `Dockerfile` | built and run successfully by a team member (December 6, 2026) |
+| Demo video & team section | **done** (demo video recorded; team listed below) |
 
 ## Layout
 `src/` code (`pipeline.py`, `replay.py`, modules), `configs/` settings, `evidence/gemini_run/` saved real-model benchmark snapshot, `data/` generated scenes, images and tasks, `results/` metrics and report, `tests/`.
 
 ## Team
-[TEAM: names and contributions]
+- Rihan Mulani
+- Rhutvika Patil
+- Rohan Solanke
+- Sanvi Pandey
